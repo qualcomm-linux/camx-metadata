@@ -15,6 +15,17 @@
  * limitations under the License.
  */
 
+/*
+ * Changes from the AOSP platform/system/media version of this file
+ * (android17-release), made by Qualcomm Technologies, Inc. to build it as
+ * a standalone library on embedded Linux, where the Android libcutils and
+ * liblog are not available:
+ * - Removed the #include <cutils/compiler.h>.
+ * - Removed the ANDROID_API markers (defined by <cutils/compiler.h> as
+ *   default symbol visibility) from all declarations. The library is
+ *   built with default visibility, so the symbols are still exported.
+ */
+
 #ifndef SYSTEM_MEDIA_PRIVATE_INCLUDE_CAMERA_METADATA_HIDDEN_H
 #define SYSTEM_MEDIA_PRIVATE_INCLUDE_CAMERA_METADATA_HIDDEN_H
 

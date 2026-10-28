@@ -15,6 +15,17 @@
  * limitations under the License.
  */
 
+/*
+ * Changes from the AOSP platform/system/media version of this file
+ * (android17-release), made by Qualcomm Technologies, Inc. to build it as
+ * a standalone library on embedded Linux, where the Android libcutils and
+ * liblog are not available:
+ * - Replaced the #include <log/log.h> with #include <stddef.h>.
+ * - Added no-op definitions of the ALOGE() and android_errorWriteLog()
+ *   logging macros, previously provided by <log/log.h>. Errors reported
+ *   through these macros are not logged.
+ */
+
 #define LOG_TAG "camera_metadata"
 
 #include <system/camera_metadata.h>

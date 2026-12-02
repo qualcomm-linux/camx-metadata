@@ -1,0 +1,3 @@
+# Code imported from AOSP platform/system/media
+camera/**
+private/camera/**

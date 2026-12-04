@@ -4,9 +4,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 # Define version - can be passed from Yocto via command line
-if(NOT DEFINED PROJECT_VERSION)
-    set(PROJECT_VERSION "0.1.0")
-endif()
+set(PROJECT_VERSION "1.0.0")
 
 project(camx_metadata VERSION ${PROJECT_VERSION})
 

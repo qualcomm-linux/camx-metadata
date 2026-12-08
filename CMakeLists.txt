@@ -33,6 +33,12 @@ set_target_properties(camx_metadata PROPERTIES
     OUTPUT_NAME "camx_metadata"
 )
 
+#Install library and package confing in lib for linux embeded
 install(TARGETS camx_metadata DESTINATION lib)
-install(DIRECTORY camera/include/system DESTINATION include)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/camx_metadata.pc DESTINATION lib/pkgconfig)
+
+#Install library and package confing in lib for Debian and Ubuntu
+install(TARGETS camx_metadata DESTINATION lib64)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/camx_metadata.pc DESTINATION lib64/pkgconfig)
+
+install(DIRECTORY camera/include/system DESTINATION include)
